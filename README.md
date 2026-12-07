@@ -6,8 +6,8 @@ pulling one kanban card at a time, directed by a product manager who writes no c
 numbers on the site are that same work: tokens, projects, the agents and skills in operation, and
 a running subscription total, all parsed from real `~/.claude/` run logs rather than typed in.
 
-**185M+ metered tokens · 150+ one-hour sprints · 275+ stories.** Counts as of September 2026; the
-site itself is the current version.
+**392M metered tokens · 158 one-hour sprints · 281 stories shipped.** Counts as of 7 December 2026;
+the site itself is the current version.
 
 ![The public dashboard: all-time tokens, subscription total, projects, skills, MCP servers, agents and work share](assets/home-dashboard.png)
 
@@ -20,8 +20,7 @@ when the window closes until it already has.
 
 So the dashboard tracks spend across all four API dimensions (`input`, `output`,
 `cache_creation`, `cache_read`) and reads it through three lenses: `modelUsage` velocity, real
-cost in euros, and a quota-delta estimate of remaining capacity. No single number tells the whole
-story; the three together do.
+cost in euros, and a quota-delta estimate of remaining capacity.
 
 ## Site map
 
